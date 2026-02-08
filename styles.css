@@ -1,0 +1,22 @@
+body {
+    background: linear-gradient(to right, #6dd5fa, #2980b9);
+    color: white;
+    height: 100vh;
+}
+.container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100%;
+}
+.card {
+    background: rgba(255, 255, 255, 0.1);
+    border: none;
+}
+.btn-custom {
+    background-color: #2980b9;
+    color: white;
+}
+.btn-custom:hover {
+    background-color: #1e5980;
+}
